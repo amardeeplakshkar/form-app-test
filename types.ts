@@ -1,4 +1,5 @@
 import * as Locales from 'date-fns/locale'
+import { IconType } from 'react-icons'
 
 // Define the FormField type
 export type FormFieldType = {
@@ -28,7 +29,7 @@ export type FormFieldType = {
   className?: string
 }
 
-export type FieldType = { name: string; isNew: boolean; index?: number }
+export type FieldType = { icon: IconType,name: string; isNew: boolean; index?: number }
 
 export interface EditorColumn {
   id: string

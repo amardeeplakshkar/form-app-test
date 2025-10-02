@@ -15,12 +15,12 @@ export const FieldSelector: React.FC<FieldSelectorProps> = ({
 }) => {
   return (
     <div className="flex md:flex-col items-start flex-wrap md:flex-nowrap gap-3 h-[70vh] overflow-y-auto">
-      {fieldTypes.map((variant) => (
+      {fieldTypes.map((variant, index) => (
         <div className="flex items-center gap-1" key={variant.name}>
           <Button
             key={variant.name}
             variant="outline"
-            onClick={() => addFormField(variant.name, variant.index)}
+            onClick={() => addFormField(variant.name, index)}
             className="rounded-full"
             size="sm"
           >

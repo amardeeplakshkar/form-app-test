@@ -1,28 +1,36 @@
 import { FieldType } from '@/types'
 
-export const fieldTypes: FieldType[] = [
-  { name: 'Checkbox', isNew: false },
-  { name: 'Combobox', isNew: false },
-  { name: 'Date Picker', isNew: false },
-  { name: 'Datetime Picker', isNew: true },
-  { name: 'File Input', isNew: false },
-  { name: 'Input', isNew: false },
-  { name: 'Input OTP', isNew: false },
-  { name: 'Location Input', isNew: true },
-  { name: 'Multi Select', isNew: false },
-  { name: 'Password', isNew: false },
-  { name: 'Phone', isNew: false },
-  { name: 'Select', isNew: false },
-  { name: 'Signature Input', isNew: true },
-  { name: 'Slider', isNew: false },
-  { name: 'Smart Datetime Input', isNew: true },
-  { name: 'Switch', isNew: false },
-  { name: 'Tags Input', isNew: false },
-  { name: 'Textarea', isNew: false },
-  { name: 'Rating', isNew: true },
-  { name: 'RadioGroup', isNew: true },
-  { name: 'Credit Card', isNew: true },
-]
+import { 
+  FiCheckSquare, FiCalendar, FiClock, FiUpload, FiEdit3, FiKey, FiPhone, FiList, 
+  FiToggleLeft, FiTag, FiStar, FiCreditCard, FiMapPin
+} from "react-icons/fi";
+import { FaRegListAlt, FaSignature, FaSlidersH } from "react-icons/fa";
+import { MdOutlineRateReview, MdOutlineRadioButtonChecked } from "react-icons/md";
+
+export const fieldTypes : FieldType[] = [
+  { name: 'Checkbox', isNew: false, icon: FiCheckSquare },
+  { name: 'Combobox', isNew: false, icon: FaRegListAlt },
+  { name: 'Date Picker', isNew: false, icon: FiCalendar },
+  { name: 'Datetime Picker', isNew: true, icon: FiClock },
+  { name: 'File Input', isNew: false, icon: FiUpload },
+  { name: 'Input', isNew: false, icon: FiEdit3 },
+  { name: 'Input OTP', isNew: false, icon: FiKey },
+  { name: 'Location Input', isNew: true, icon: FiMapPin },
+  { name: 'Multi Select', isNew: false, icon: FaRegListAlt },
+  { name: 'Password', isNew: false, icon: FiKey },
+  { name: 'Phone', isNew: false, icon: FiPhone },
+  { name: 'Select', isNew: false, icon: FiList },
+  { name: 'Signature Input', isNew: true, icon: FaSignature },
+  { name: 'Slider', isNew: false, icon: FaSlidersH },
+  { name: 'Smart Datetime Input', isNew: true, icon: FiClock },
+  { name: 'Switch', isNew: false, icon: FiToggleLeft },
+  { name: 'Tags Input', isNew: false, icon: FiTag },
+  { name: 'Textarea', isNew: false, icon: MdOutlineRateReview },
+  { name: 'Rating', isNew: true, icon: FiStar },
+  { name: 'RadioGroup', isNew: true, icon: MdOutlineRadioButtonChecked },
+  { name: 'Credit Card', isNew: true, icon: FiCreditCard },
+];
+
 
 export const defaultFieldConfig: Record<
   string,
